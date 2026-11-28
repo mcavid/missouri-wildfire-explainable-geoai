@@ -1,0 +1,61 @@
+ecoregion_code,ecoregion_name,category_code,category_name,cells,group_cells,percent_cells
+39,Ozark Highlands,102,"GR2: Low-load, dry-climate grass",1371,3204,42.7902621722846
+39,Ozark Highlands,103,"GR3: Low-load, very coarse, humid-climate grass",0,3204,0
+39,Ozark Highlands,182,TL2: Low-load broadleaf litter,1,3204,0.031210986267166
+39,Ozark Highlands,185,TL5: High-load conifer litter,1,3204,0.031210986267166
+39,Ozark Highlands,186,TL6: Moderate-load broadleaf litter,34,3204,1.06117353308365
+39,Ozark Highlands,188,TL8: Long-needle litter,317,3204,9.89388264669163
+39,Ozark Highlands,189,TL9: Very-high-load broadleaf litter,1334,3204,41.6354556803995
+39,Ozark Highlands,91,NB1: Urban/developed,58,3204,1.81023720349563
+39,Ozark Highlands,93,NB3: Agricultural,44,3204,1.37328339575531
+39,Ozark Highlands,98,NB8: Open water,44,3204,1.37328339575531
+40,Central Irregular Plains,102,"GR2: Low-load, dry-climate grass",1276,2260,56.4601769911504
+40,Central Irregular Plains,103,"GR3: Low-load, very coarse, humid-climate grass",1,2260,0.0442477876106195
+40,Central Irregular Plains,182,TL2: Low-load broadleaf litter,49,2260,2.16814159292035
+40,Central Irregular Plains,185,TL5: High-load conifer litter,0,2260,0
+40,Central Irregular Plains,186,TL6: Moderate-load broadleaf litter,47,2260,2.07964601769911
+40,Central Irregular Plains,188,TL8: Long-needle litter,0,2260,0
+40,Central Irregular Plains,189,TL9: Very-high-load broadleaf litter,1,2260,0.0442477876106195
+40,Central Irregular Plains,91,NB1: Urban/developed,41,2260,1.8141592920354
+40,Central Irregular Plains,93,NB3: Agricultural,840,2260,37.1681415929204
+40,Central Irregular Plains,98,NB8: Open water,5,2260,0.221238938053097
+47,Western Corn Belt Plains,102,"GR2: Low-load, dry-climate grass",77,558,13.7992831541219
+47,Western Corn Belt Plains,103,"GR3: Low-load, very coarse, humid-climate grass",0,558,0
+47,Western Corn Belt Plains,182,TL2: Low-load broadleaf litter,9,558,1.61290322580645
+47,Western Corn Belt Plains,185,TL5: High-load conifer litter,0,558,0
+47,Western Corn Belt Plains,186,TL6: Moderate-load broadleaf litter,3,558,0.537634408602151
+47,Western Corn Belt Plains,188,TL8: Long-needle litter,0,558,0
+47,Western Corn Belt Plains,189,TL9: Very-high-load broadleaf litter,0,558,0
+47,Western Corn Belt Plains,91,NB1: Urban/developed,28,558,5.01792114695341
+47,Western Corn Belt Plains,93,NB3: Agricultural,439,558,78.673835125448
+47,Western Corn Belt Plains,98,NB8: Open water,2,558,0.3584229390681
+72,Interior River Valleys and Hills,102,"GR2: Low-load, dry-climate grass",193,793,24.3379571248424
+72,Interior River Valleys and Hills,103,"GR3: Low-load, very coarse, humid-climate grass",1,793,0.126103404791929
+72,Interior River Valleys and Hills,182,TL2: Low-load broadleaf litter,26,793,3.27868852459016
+72,Interior River Valleys and Hills,185,TL5: High-load conifer litter,0,793,0
+72,Interior River Valleys and Hills,186,TL6: Moderate-load broadleaf litter,84,793,10.5926860025221
+72,Interior River Valleys and Hills,188,TL8: Long-needle litter,0,793,0
+72,Interior River Valleys and Hills,189,TL9: Very-high-load broadleaf litter,181,793,22.8247162673392
+72,Interior River Valleys and Hills,91,NB1: Urban/developed,74,793,9.33165195460277
+72,Interior River Valleys and Hills,93,NB3: Agricultural,229,793,28.8776796973518
+72,Interior River Valleys and Hills,98,NB8: Open water,5,793,0.630517023959647
+73,Mississippi Alluvial Plain,102,"GR2: Low-load, dry-climate grass",2,377,0.530503978779841
+73,Mississippi Alluvial Plain,103,"GR3: Low-load, very coarse, humid-climate grass",0,377,0
+73,Mississippi Alluvial Plain,182,TL2: Low-load broadleaf litter,6,377,1.59151193633952
+73,Mississippi Alluvial Plain,185,TL5: High-load conifer litter,0,377,0
+73,Mississippi Alluvial Plain,186,TL6: Moderate-load broadleaf litter,0,377,0
+73,Mississippi Alluvial Plain,188,TL8: Long-needle litter,0,377,0
+73,Mississippi Alluvial Plain,189,TL9: Very-high-load broadleaf litter,0,377,0
+73,Mississippi Alluvial Plain,91,NB1: Urban/developed,3,377,0.795755968169761
+73,Mississippi Alluvial Plain,93,NB3: Agricultural,364,377,96.551724137931
+73,Mississippi Alluvial Plain,98,NB8: Open water,2,377,0.530503978779841
+74,Mississippi Valley Loess Plains,102,"GR2: Low-load, dry-climate grass",7,37,18.9189189189189
+74,Mississippi Valley Loess Plains,103,"GR3: Low-load, very coarse, humid-climate grass",0,37,0
+74,Mississippi Valley Loess Plains,182,TL2: Low-load broadleaf litter,2,37,5.40540540540541
+74,Mississippi Valley Loess Plains,185,TL5: High-load conifer litter,0,37,0
+74,Mississippi Valley Loess Plains,186,TL6: Moderate-load broadleaf litter,0,37,0
+74,Mississippi Valley Loess Plains,188,TL8: Long-needle litter,0,37,0
+74,Mississippi Valley Loess Plains,189,TL9: Very-high-load broadleaf litter,0,37,0
+74,Mississippi Valley Loess Plains,91,NB1: Urban/developed,1,37,2.7027027027027
+74,Mississippi Valley Loess Plains,93,NB3: Agricultural,27,37,72.972972972973
+74,Mississippi Valley Loess Plains,98,NB8: Open water,0,37,0

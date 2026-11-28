@@ -1,0 +1,21 @@
+{
+  "provider": "US Environmental Protection Agency",
+  "landing_page": "https://www.epa.gov/eco-research/ecoregion-download-files-state-region-7",
+  "retrieved_date": "2026-11-19",
+  "metadata_publication_date": "2010-05-01",
+  "use": "Regional summaries and held-out ecoregion validation.",
+  "files": [
+    {
+      "file": "mo_eco_l3.zip",
+      "url": "https://dmap-prod-oms-edc.s3.us-east-1.amazonaws.com/ORD/Ecoregions/mo/mo_eco_l3.zip",
+      "sha256": "4120f2fde92d5c992686a99ed0a59fca4cabdc372b28aef74261c6aac8bc9b95",
+      "bytes": 488258
+    },
+    {
+      "file": "mo_eco_l3.htm",
+      "url": "https://dmap-prod-oms-edc.s3.us-east-1.amazonaws.com/ORD/Ecoregions/mo/mo_eco_l3.htm",
+      "sha256": "c9f0f04f4ebf2c7bf16d39c55df7d2c3408ec72cdbdf502f5e9ad62c3a487cf9",
+      "bytes": 24549
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+ecoregion_code,ecoregion_name,category_code,category_name,cells,group_cells,percent_cells
+39,Ozark Highlands,11,Open water,18,3204,0.561797752808989
+39,Ozark Highlands,22,"Developed, low intensity",14,3204,0.436953807740325
+39,Ozark Highlands,23,"Developed, medium intensity",1,3204,0.031210986267166
+39,Ozark Highlands,24,"Developed, high intensity",0,3204,0
+39,Ozark Highlands,41,Deciduous forest,2175,3204,67.8838951310861
+39,Ozark Highlands,42,Evergreen forest,2,3204,0.0624219725343321
+39,Ozark Highlands,43,Mixed forest,2,3204,0.0624219725343321
+39,Ozark Highlands,81,Pasture/hay,956,3204,29.8377028714107
+39,Ozark Highlands,82,Cultivated crops,36,3204,1.12359550561798
+39,Ozark Highlands,90,Woody wetlands,0,3204,0
+39,Ozark Highlands,95,Emergent herbaceous wetlands,0,3204,0
+40,Central Irregular Plains,11,Open water,5,2260,0.221238938053097
+40,Central Irregular Plains,22,"Developed, low intensity",18,2260,0.79646017699115
+40,Central Irregular Plains,23,"Developed, medium intensity",2,2260,0.0884955752212389
+40,Central Irregular Plains,24,"Developed, high intensity",1,2260,0.0442477876106195
+40,Central Irregular Plains,41,Deciduous forest,159,2260,7.0353982300885
+40,Central Irregular Plains,42,Evergreen forest,0,2260,0
+40,Central Irregular Plains,43,Mixed forest,0,2260,0
+40,Central Irregular Plains,81,Pasture/hay,1253,2260,55.4424778761062
+40,Central Irregular Plains,82,Cultivated crops,808,2260,35.7522123893805
+40,Central Irregular Plains,90,Woody wetlands,11,2260,0.486725663716814
+40,Central Irregular Plains,95,Emergent herbaceous wetlands,3,2260,0.132743362831858
+47,Western Corn Belt Plains,11,Open water,1,558,0.17921146953405
+47,Western Corn Belt Plains,22,"Developed, low intensity",14,558,2.5089605734767
+47,Western Corn Belt Plains,23,"Developed, medium intensity",2,558,0.3584229390681
+47,Western Corn Belt Plains,24,"Developed, high intensity",3,558,0.537634408602151
+47,Western Corn Belt Plains,41,Deciduous forest,22,558,3.9426523297491
+47,Western Corn Belt Plains,42,Evergreen forest,0,558,0
+47,Western Corn Belt Plains,43,Mixed forest,0,558,0
+47,Western Corn Belt Plains,81,Pasture/hay,79,558,14.15770609319
+47,Western Corn Belt Plains,82,Cultivated crops,435,558,77.9569892473118
+47,Western Corn Belt Plains,90,Woody wetlands,1,558,0.17921146953405
+47,Western Corn Belt Plains,95,Emergent herbaceous wetlands,1,558,0.17921146953405
+72,Interior River Valleys and Hills,11,Open water,3,793,0.378310214375788
+72,Interior River Valleys and Hills,22,"Developed, low intensity",38,793,4.79192938209332
+72,Interior River Valleys and Hills,23,"Developed, medium intensity",18,793,2.26986128625473
+72,Interior River Valleys and Hills,24,"Developed, high intensity",2,793,0.252206809583859
+72,Interior River Valleys and Hills,41,Deciduous forest,331,793,41.7402269861286
+72,Interior River Valleys and Hills,42,Evergreen forest,0,793,0
+72,Interior River Valleys and Hills,43,Mixed forest,0,793,0
+72,Interior River Valleys and Hills,81,Pasture/hay,191,793,24.0857503152585
+72,Interior River Valleys and Hills,82,Cultivated crops,204,793,25.7250945775536
+72,Interior River Valleys and Hills,90,Woody wetlands,5,793,0.630517023959647
+72,Interior River Valleys and Hills,95,Emergent herbaceous wetlands,1,793,0.126103404791929
+73,Mississippi Alluvial Plain,11,Open water,2,377,0.530503978779841
+73,Mississippi Alluvial Plain,22,"Developed, low intensity",0,377,0
+73,Mississippi Alluvial Plain,23,"Developed, medium intensity",0,377,0
+73,Mississippi Alluvial Plain,24,"Developed, high intensity",0,377,0
+73,Mississippi Alluvial Plain,41,Deciduous forest,0,377,0
+73,Mississippi Alluvial Plain,42,Evergreen forest,0,377,0
+73,Mississippi Alluvial Plain,43,Mixed forest,0,377,0
+73,Mississippi Alluvial Plain,81,Pasture/hay,2,377,0.530503978779841
+73,Mississippi Alluvial Plain,82,Cultivated crops,366,377,97.0822281167109
+73,Mississippi Alluvial Plain,90,Woody wetlands,6,377,1.59151193633952
+73,Mississippi Alluvial Plain,95,Emergent herbaceous wetlands,1,377,0.26525198938992
+74,Mississippi Valley Loess Plains,11,Open water,0,37,0
+74,Mississippi Valley Loess Plains,22,"Developed, low intensity",0,37,0
+74,Mississippi Valley Loess Plains,23,"Developed, medium intensity",0,37,0
+74,Mississippi Valley Loess Plains,24,"Developed, high intensity",0,37,0
+74,Mississippi Valley Loess Plains,41,Deciduous forest,5,37,13.5135135135135
+74,Mississippi Valley Loess Plains,42,Evergreen forest,0,37,0
+74,Mississippi Valley Loess Plains,43,Mixed forest,0,37,0
+74,Mississippi Valley Loess Plains,81,Pasture/hay,7,37,18.9189189189189
+74,Mississippi Valley Loess Plains,82,Cultivated crops,25,37,67.5675675675676
+74,Mississippi Valley Loess Plains,90,Woody wetlands,0,37,0
+74,Mississippi Valley Loess Plains,95,Emergent herbaceous wetlands,0,37,0

@@ -1,0 +1,13 @@
+{
+  "county_spearman": {
+    "rf_susc": 0.5978379231436913,
+    "rf_nested_oof_prob": 0.5962518740629685
+  },
+  "perimeters": {
+    "fires": 15,
+    "matched": 14,
+    "area_km2": 54.51356948078293,
+    "upper_area_fraction": 0.9263407811819426,
+    "upper_grid_fraction": 0.4025702841741459
+  }
+}

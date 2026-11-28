@@ -1,0 +1,34 @@
+predictor,label,cells_in_class,reference_for_vif,vif_continuous_only,vif_with_class_indicators
+elevation,Elevation,,False,1.8264802731608589,1.9171404416663911
+slope,Slope,,False,3.925180817101944,4.3092306826093125
+northness,Northness,,False,1.0808792875513675,1.0946851514288818
+eastness,Eastness,,False,1.0690578324772364,1.0769294678284189
+canopy,Canopy cover,,False,6.2387328383824503,13.871516325536776
+ndvi,NDVI,,False,4.8093966953097071,10.131953773026328
+temperature,Temperature,,False,5.1659908231753429,5.306635451008451
+precipitation,Precipitation,,False,12.681265075351089,12.922235031250413
+pdsi,PDSI,,False,5.636741673120488,5.7189036500501933
+wind,Wind speed,,False,1.5187890193521889,1.5413464578965905
+road_distance,Distance to roads,,False,1.3102372545708019,1.3965583994352118
+population,Population,,False,1.4452726504189424,5.046115217712468
+lc_11,Open water,29,False,,1.907939450482171
+lc_22,"Developed, low intensity",84,False,,2.972749684551085
+lc_23,"Developed, medium intensity",23,False,,1.6021895407154796
+lc_24,"Developed, high intensity",6,False,,1.1468568202673572
+lc_41,Deciduous forest,2692,True,,
+lc_42,Evergreen forest,2,False,,1.0102713739810829
+lc_43,Mixed forest,2,False,,1.00264522797832
+lc_81,Pasture/hay,2488,False,,4.3391527641326313
+lc_82,Cultivated crops,1874,False,,9.7455582305815849
+lc_90,Woody wetlands,23,False,,1.1817747894622148
+lc_95,Emergent herbaceous wetlands,6,False,,1.5602914679056321
+fuel_102,"GR2 · Low-load, dry-climate grass",2926,True,,
+fuel_103,"GR3 · Low-load, very coarse, humid-climate grass",2,False,,1.5188591155709601
+fuel_182,TL2 · Low-load broadleaf litter,93,False,,1.3582773055623512
+fuel_185,TL5 · High-load conifer litter,1,False,,1.0035291961498383
+fuel_186,TL6 · Moderate-load broadleaf litter,168,False,,1.2918339196133246
+fuel_188,TL8 · Long-needle litter,317,False,,1.6704024220365801
+fuel_189,TL9 · Very-high-load broadleaf litter,1516,False,,4.1290868080601335
+fuel_91,NB1 · Urban/developed,205,False,,3.3277090491781043
+fuel_93,NB3 · Agricultural,1943,False,,7.5068159914674775
+fuel_98,NB8 · Open water,58,False,,2.2815229340620635

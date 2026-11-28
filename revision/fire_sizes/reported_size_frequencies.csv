@@ -1,0 +1,15 @@
+population,reported_size_band,reports,percent_of_all_reports,percent_of_positive_sizes
+grid_assigned_reports,missing,23,0.202304512,
+grid_assigned_reports,zero,27,0.237487906,
+grid_assigned_reports,0 < acres < 1,5260,46.266162371,46.470536266
+grid_assigned_reports,1 <= acres < 10,3968,34.901926291,35.056100362
+grid_assigned_reports,10 <= acres < 100,1703,14.979329756,15.045498719
+grid_assigned_reports,100 <= acres < 1000,368,3.236872196,3.251170598
+grid_assigned_reports,acres >= 1000,20,0.175916967,0.176694054
+all_selected_reports,missing,23,0.201154452,
+all_selected_reports,zero,27,0.236137835,
+all_selected_reports,0 < acres < 1,5300,46.352982333,46.556570625
+all_selected_reports,1 <= acres < 10,3988,34.878432744,35.031623331
+all_selected_reports,10 <= acres < 100,1707,14.929158650,14.994729445
+all_selected_reports,100 <= acres < 1000,369,3.227217072,3.241391427
+all_selected_reports,acres >= 1000,20,0.174916914,0.175685172

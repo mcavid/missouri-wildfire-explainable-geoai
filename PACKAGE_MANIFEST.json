@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-13",
-  "scope": "Complete local publication package; excludes this manifest itself",
+  "date": "2026-11-27",
+  "scope": "Original publication package and revision analyses; excludes this manifest itself",
   "files": [
     {
       "path": ".gitattributes",
@@ -9,8 +9,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 887,
-      "sha256": "5ebdc04075b359f5e80524fe6f8afcfea275213aaf09aaf380e98ed5a6144316"
+      "bytes": 934,
+      "sha256": "6895a59ab6430300e17359747e17591b410651f91c758b6b5936b4c35766d691"
     },
     {
       "path": ".gitignore",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5576,
-      "sha256": "27f9d687ad01657a61c1df38c2fb4d1e9d482ec78ca97d2c92110f658ddfd3cc"
+      "bytes": 5766,
+      "sha256": "6c94b8457de6ec92a5d99192857c79c2c0f35f01c5c28ba35753e32e1f9cf5c6"
     },
     {
       "path": "RESEARCH_MANIFEST.json",
@@ -586,6 +586,821 @@
       "path": "results/xgb_spatial_cv_results.csv",
       "bytes": 514,
       "sha256": "f202fc91b015fb824666665920238d7521e1b9b87888a24c090b779bf47822fe"
+    },
+    {
+      "path": "revision/.gitignore",
+      "bytes": 447,
+      "sha256": "0c001295d904a01e39cb328134bcdb73428bcbf19837bacb73645d89e3c2d9ac"
+    },
+    {
+      "path": "revision/README.md",
+      "bytes": 4960,
+      "sha256": "cb7ad33e6576d1e01d0417f4719715e093de4b29517237342ab2e3f0339754b5"
+    },
+    {
+      "path": "revision/block_errors/block_error_funnel.py",
+      "bytes": 8048,
+      "sha256": "cfb5a04ac7c61427a78330ffb4009e14d57d25079c74992943ddbe32d0a152c9"
+    },
+    {
+      "path": "revision/block_errors/block_false_negative_rates.csv",
+      "bytes": 9731,
+      "sha256": "2d04945a540c5af7233713d538dd05cbb9aee8877760665ddf1a0a2b7f07fd4f"
+    },
+    {
+      "path": "revision/block_errors/heterogeneity_tests.csv",
+      "bytes": 296,
+      "sha256": "03ab2f71a9cc5acbad6f4787000226b8d2dc99f0fac19ac1fb7f8f9ab3de1857"
+    },
+    {
+      "path": "revision/class_boundaries/quintile_boundaries.csv",
+      "bytes": 400,
+      "sha256": "a7dc106b8d59727f73ad309bc4a598a427fa8f2ce20e71c12153ca0b1879e9d4"
+    },
+    {
+      "path": "revision/class_uncertainty/check_variability.py",
+      "bytes": 5571,
+      "sha256": "4408ff4f91b61ca9196fcbe04c5e710a97119990c57b3c717f93915b575c5c50"
+    },
+    {
+      "path": "revision/class_uncertainty/contrast_summary.csv",
+      "bytes": 1040,
+      "sha256": "05825f669570085a98626c8e5811392b104aabc250cc902c1a7d750857d0d3a5"
+    },
+    {
+      "path": "revision/class_uncertainty/paired_model_results.csv",
+      "bytes": 736,
+      "sha256": "1c1ed3bca8a571e0e41c41dea68efa797bb38138b5638eb103eef9043b0fb9d8"
+    },
+    {
+      "path": "revision/class_uncertainty/quintiles_by_fold.csv",
+      "bytes": 1025,
+      "sha256": "f5d5e3c0ebfe944587e7027bf9420085bb79254c6ff0ffa0dc39c5e38f12a4dc"
+    },
+    {
+      "path": "revision/correlations/pearson_correlations.csv",
+      "bytes": 23416,
+      "sha256": "7dc39d7eccf1e011149931a91e0ec2197083bc7c98b0e9c931c687b173e3e123"
+    },
+    {
+      "path": "revision/correlations/predictor_diagnostics.py",
+      "bytes": 4269,
+      "sha256": "7b56ed4ce1adf6055f8f770c298918bbecce7ddc60a0d93d2f70a008c2fc888a"
+    },
+    {
+      "path": "revision/correlations/variance_inflation_factors.csv",
+      "bytes": 2126,
+      "sha256": "3a6af61aa85c234ad50f34f137ce6b3ca7b0250e0cf999960eb788bde0f1a546"
+    },
+    {
+      "path": "revision/count_errors/spatial_count_errors.csv",
+      "bytes": 682,
+      "sha256": "7bf8b221c89d8f583f204cc299844ebcee28e71269032748757b5ba7d48618a1"
+    },
+    {
+      "path": "revision/count_errors/summarize_count_errors.py",
+      "bytes": 3279,
+      "sha256": "d4704b57d6561c16e937976c05058177a6bedad7304e64533e67b48baf06b4ae"
+    },
+    {
+      "path": "revision/count_model/check_count_inversion.R",
+      "bytes": 8747,
+      "sha256": "14159dfd3b1751221b43b842f48dc33c6a8e83d38d898c270664db2579259d81"
+    },
+    {
+      "path": "revision/count_model/counts_by_rf_class.csv",
+      "bytes": 2934,
+      "sha256": "5058e8e6a2f78d2de2c4c88cc471afc9976f8b817c6f85777937abe33ea85f8d"
+    },
+    {
+      "path": "revision/count_model/fold_diagnostics.csv",
+      "bytes": 541,
+      "sha256": "1eb810b531f16b2fc6febaf26aa1adfcc9fb35abe5d9b2a7dc2f477d26485886"
+    },
+    {
+      "path": "revision/count_model/held_out_counts.csv",
+      "bytes": 308296,
+      "sha256": "bd7c7174329f367edd355c33575c621e5b67a0ed55146c5f443cb407bb76296c"
+    },
+    {
+      "path": "revision/count_model/high_very_high_contrast.csv",
+      "bytes": 298,
+      "sha256": "05001ba1c45c698fca7ccba6c9f6c3e8207844570b6212f98aab03a29a3b4e86"
+    },
+    {
+      "path": "revision/discrimination/all_fold_metrics.csv",
+      "bytes": 4811,
+      "sha256": "01d2bc91b8dbb40205ec308a0d93c4e03c8e11171e2b8f401833e717439bdbf3"
+    },
+    {
+      "path": "revision/discrimination/figure_input_scores.csv",
+      "bytes": 1640873,
+      "sha256": "362e69d15758408043a46e891e03e63e950a07389a9826c9650fdc4936e88608"
+    },
+    {
+      "path": "revision/discrimination/fold_mean_sd_comparison.csv",
+      "bytes": 1313,
+      "sha256": "6fb4e32c8d6101e3f6fcba852cba0608d72b60b3a3acf4ac1abf36a0d9945667"
+    },
+    {
+      "path": "revision/discrimination/make_figures.py",
+      "bytes": 4976,
+      "sha256": "71057ba644948643bf9e35000366bf25d0e7f2edd19556a0fc539771314247a3"
+    },
+    {
+      "path": "revision/discrimination/metrics.py",
+      "bytes": 1717,
+      "sha256": "853ccb21b1322f5a8cd48689c587186bd9874af73451dd1726ed75e4b7b54a89"
+    },
+    {
+      "path": "revision/discrimination/nested_paired_fold_differences.csv",
+      "bytes": 441,
+      "sha256": "19860c01a163ea9680f71ac56a233c066061c06e7af12d12351aa1d9005a0271"
+    },
+    {
+      "path": "revision/discrimination/pooled_oof_metrics.csv",
+      "bytes": 917,
+      "sha256": "c41c67f5019b6e32eec48421c415737bc207718cd3eb60d72f52ec073c7c9754"
+    },
+    {
+      "path": "revision/ecoregions/cell_geographical_context.csv",
+      "bytes": 1442479,
+      "sha256": "7a50389b255a73216cae1e0f64a075db8f642f8a9edc210c8c125bdeec1890e1"
+    },
+    {
+      "path": "revision/ecoregions/class_fuel_composition.csv",
+      "bytes": 3269,
+      "sha256": "43d02610bc1f9d561cf1f4633cdc3b2096a374480eb1e80c17998fdb91c7cdb1"
+    },
+    {
+      "path": "revision/ecoregions/class_grouped_contributions.csv",
+      "bytes": 1038,
+      "sha256": "699235faa2a90b0d385f9eca680f9cbf97417e34d1e601781232a2cec589b742"
+    },
+    {
+      "path": "revision/ecoregions/class_landcover_composition.csv",
+      "bytes": 2795,
+      "sha256": "ae36c418113fd9ce5744d73d3d98a950affdaa722dec1f74944591aaf920dbf7"
+    },
+    {
+      "path": "revision/ecoregions/class_predictor_summary.csv",
+      "bytes": 5403,
+      "sha256": "89badbd182bcf9607fda098e48d4289952c56d6312e35461d8f1a01c899c1c13"
+    },
+    {
+      "path": "revision/ecoregions/class_shap_summary.csv",
+      "bytes": 12729,
+      "sha256": "e69aac53452f9ee97223eb59da5b75851b7b43c4bae64fc2d7d205ded623764b"
+    },
+    {
+      "path": "revision/ecoregions/fetch_sources.py",
+      "bytes": 642,
+      "sha256": "de577d7506a942dd5319887d28c845007b0f94263afcd9fa4f99d7713c813fd1"
+    },
+    {
+      "path": "revision/ecoregions/make_figure_5.py",
+      "bytes": 5873,
+      "sha256": "e1e49de7c75134f9ac45eefd45c2c0fce277ef26f41297f9a72ede11e9dae2a1"
+    },
+    {
+      "path": "revision/ecoregions/regional_class_distribution.csv",
+      "bytes": 2467,
+      "sha256": "3b58689a86b3f427d98ff1199cb77d2bb8460938d1d4cec3c54b490824e9434b"
+    },
+    {
+      "path": "revision/ecoregions/regional_fuel_composition.csv",
+      "bytes": 4993,
+      "sha256": "e29a884317c927f75b5d67be0ab8c93ee01065247fb5cb56946b86fd78ae5043"
+    },
+    {
+      "path": "revision/ecoregions/regional_grouped_contributions.csv",
+      "bytes": 1340,
+      "sha256": "ebc7ed63b8eb06ea39a6df9bb422fe843040516e5d8eb3d3065ebd9a5637a6a0"
+    },
+    {
+      "path": "revision/ecoregions/regional_landcover_composition.csv",
+      "bytes": 4752,
+      "sha256": "a00f8743ccd1b60d368d328ad5b3501f845d8e14df5031b799c0b3ba01017085"
+    },
+    {
+      "path": "revision/ecoregions/regional_predictor_summary.csv",
+      "bytes": 7964,
+      "sha256": "7bb8884b890525a9eac7e4e0e5dbc4ffdf2d94a9c6583f0fbbcfa7c152e4f1d6"
+    },
+    {
+      "path": "revision/ecoregions/regional_shap_summary.csv",
+      "bytes": 19380,
+      "sha256": "e1390e40ddde927f4bb84a69c81c98fea3f4215d26397b408b1ce72df3487489"
+    },
+    {
+      "path": "revision/ecoregions/regional_susceptibility_summary.csv",
+      "bytes": 973,
+      "sha256": "6a2a1258dc73404c50f1c8b11dd71b754e2d47a70257ade1263a3248893744c3"
+    },
+    {
+      "path": "revision/ecoregions/reproduce_analysis.py",
+      "bytes": 21838,
+      "sha256": "911b0fafb39af2512f057ca2cf1cb98f97d16fde9510339c1b39830d532eadb3"
+    },
+    {
+      "path": "revision/ecoregions/saved_map_cutpoints.csv",
+      "bytes": 163,
+      "sha256": "1d408bdce646d30ba1013a06420e40210d8c0ca8e3af182b2f407498a4f19988"
+    },
+    {
+      "path": "revision/ecoregions/sources/source_provenance.json",
+      "bytes": 812,
+      "sha256": "145927e4a56cf02a97cfa13b39821a887d38331e95c839151e2e89b8e50e8877"
+    },
+    {
+      "path": "revision/external_benchmarks/compare_benchmarks.py",
+      "bytes": 4287,
+      "sha256": "eae8ad54e43a53b30f3156d08bae58135777390730a88478d1c4e742fe11b4d6"
+    },
+    {
+      "path": "revision/external_benchmarks/county_comparison.csv",
+      "bytes": 10365,
+      "sha256": "77ef4f51242cf9460902c197da495d369783f65563fd46214414dbd4762bfe20"
+    },
+    {
+      "path": "revision/external_benchmarks/mtbs_area_by_map_class.csv",
+      "bytes": 230,
+      "sha256": "e70012a913ac2ef92b6c3b8a3e509c32832cb8c48fb8cf9b74f35883b7f395e7"
+    },
+    {
+      "path": "revision/external_benchmarks/mtbs_events.csv",
+      "bytes": 1544,
+      "sha256": "0835a9d257db945ae8656bdb0309c9aab224c15120748c9234251b2d55362ef5"
+    },
+    {
+      "path": "revision/external_benchmarks/prepare_sources.py",
+      "bytes": 3748,
+      "sha256": "f7552c702ef79e8c01720e94a525adb1c2003a489338bf6e014cba5c5f603907"
+    },
+    {
+      "path": "revision/external_benchmarks/sources_provenance.json",
+      "bytes": 3073,
+      "sha256": "d07d41bef209809c470dcd6d0af4b01ecbc514c8b2407a58af90118c783b9fc3"
+    },
+    {
+      "path": "revision/external_benchmarks/summary.json",
+      "bytes": 298,
+      "sha256": "f7255f65662684d1eac8dc450ea682614e429daef4a5189b9fa66ea9f22bba5f"
+    },
+    {
+      "path": "revision/figures/Figure_1.png",
+      "bytes": 997340,
+      "sha256": "68f17953d62cd3cdd0e5b70dd77b3387a9a4667e104043516d5710fcb9cacf9d"
+    },
+    {
+      "path": "revision/figures/Figure_2.png",
+      "bytes": 728479,
+      "sha256": "151fab50f5098cf82813532fbba33f8d4587afdab1927ad904f179c4fe2adeec"
+    },
+    {
+      "path": "revision/figures/Figure_3.png",
+      "bytes": 181064,
+      "sha256": "2552920448aee37599bcffde4429a998f719e710a4f4d7cb6e095ac3ed858b97"
+    },
+    {
+      "path": "revision/figures/Figure_4.png",
+      "bytes": 2575493,
+      "sha256": "a60b9a5fde54dd2fb7158c3693f9449516830d1aa40916fe532fce9f23cadfc5"
+    },
+    {
+      "path": "revision/figures/Figure_5.png",
+      "bytes": 1069272,
+      "sha256": "6f98bc812b4dd26b14794b45196c87694b3c25da192b9473d9fcf9354f99dcff"
+    },
+    {
+      "path": "revision/figures/Figure_6.png",
+      "bytes": 222106,
+      "sha256": "19509007856742ebfe1ef38755023203f05ce02da1cc7b46e96bdf54c1bb0ebf"
+    },
+    {
+      "path": "revision/figures/Figure_7.png",
+      "bytes": 1173215,
+      "sha256": "51cdd3cbc0ea2be4a7087330df34e9297f2e8b40d19450bf24161a2e1f2c79a1"
+    },
+    {
+      "path": "revision/figures/Figure_8.png",
+      "bytes": 937527,
+      "sha256": "22098925e0a9cadbaec57e4e1092a2295e73969a1e77af82165445e84d436b3a"
+    },
+    {
+      "path": "revision/figures/Figure_S1.png",
+      "bytes": 549977,
+      "sha256": "6aed44f441070a3702cc3e19ebe7309ce8d91f0dc595a1c10391591af1fcc2a1"
+    },
+    {
+      "path": "revision/figures/Figure_S10.png",
+      "bytes": 244259,
+      "sha256": "3ea7afe2493f9efbf7a8cd6906f75b320e1d570068aa187205e4cd0abf385708"
+    },
+    {
+      "path": "revision/figures/Figure_S2.png",
+      "bytes": 346651,
+      "sha256": "90bdc5110cd354468c453f64d125e9745097135b628998bc669aaf5e0e7daada"
+    },
+    {
+      "path": "revision/figures/Figure_S3.png",
+      "bytes": 799413,
+      "sha256": "2a73c8f6351131c2e0a007576bb75d65c52033a6fdcd7e394f00aaecafd56df3"
+    },
+    {
+      "path": "revision/figures/Figure_S4.png",
+      "bytes": 1121003,
+      "sha256": "8f4dd675256330cc3a8ceada431a75e6b46e8352d7b1daa23e4e1ad49a204f6c"
+    },
+    {
+      "path": "revision/figures/Figure_S5.png",
+      "bytes": 652631,
+      "sha256": "6f7dc331c707b575b7c71781d2288cf8e90e0f649a7ab97788f49ad64dfa552b"
+    },
+    {
+      "path": "revision/figures/Figure_S6.png",
+      "bytes": 721851,
+      "sha256": "cdc309b7aec2b27a310e7a8c369b213bbac13bb6e97b5abc8deaa2be453f18ee"
+    },
+    {
+      "path": "revision/figures/Figure_S7.png",
+      "bytes": 775490,
+      "sha256": "44ea1a536d701ac3d6b02522613b8d7ce24c0a1c6ea75f6e55e2e225d305a296"
+    },
+    {
+      "path": "revision/figures/Figure_S8.png",
+      "bytes": 708635,
+      "sha256": "19e05a45a16826e2fb674d64ce7c96b72ed4a224b0637d8bc1091902532a4331"
+    },
+    {
+      "path": "revision/figures/Figure_S9.png",
+      "bytes": 845400,
+      "sha256": "442e3d381c06f1232d938342cab46dff8ad6448a58697681c2b38cff04f16293"
+    },
+    {
+      "path": "revision/fire_sizes/occurrence_distribution_summary.csv",
+      "bytes": 519,
+      "sha256": "bb76b148d3137f6b77dfca9f4af3dcba3ed7f6a8a46c8ca28aab56d031b756ba"
+    },
+    {
+      "path": "revision/fire_sizes/reported_size_frequencies.csv",
+      "bytes": 938,
+      "sha256": "780b31b1072f1a416e61a7b7c5d88a0ff581c3b4afa3c052f8787e89e0ea8e0a"
+    },
+    {
+      "path": "revision/fire_sizes/summarize_fire_sizes.py",
+      "bytes": 4321,
+      "sha256": "ec09f265648ba405cbe96ff2acc367811a48c0f21dec9c385398399a4f665fcc"
+    },
+    {
+      "path": "revision/fold_coverage/fold_coverage.py",
+      "bytes": 2415,
+      "sha256": "b854441867fcf32c93674e72310da0ff7f4df8cc28e5213d1c05d3866e5aa367"
+    },
+    {
+      "path": "revision/fold_coverage/outer_fold_coverage.csv",
+      "bytes": 323,
+      "sha256": "5c7873c7eaf82ae9e71aded501a9e5bec0a1db3ed3f8cb7a6d3e2136dd765de6"
+    },
+    {
+      "path": "revision/grid_coverage/check_grid_area.py",
+      "bytes": 4847,
+      "sha256": "b76b0119e662d4c404fc1bdf7946d153fb79ea04f49084e3394fd7400e5cea18"
+    },
+    {
+      "path": "revision/grid_coverage/grid_area_comparison.csv",
+      "bytes": 899,
+      "sha256": "3139fc235febf4f7d6fe63fc9e51f0a36782ee5af32da0aae9ad81eabc870ebf"
+    },
+    {
+      "path": "revision/grid_resolution/audit_grid_resolution.py",
+      "bytes": 12495,
+      "sha256": "5d3a389bbd1ac6111c0f1f47ea25c5a3cd341fc46b175a11dbfb5411d664fec7"
+    },
+    {
+      "path": "revision/grid_resolution/existing_landcover_generalization_evidence.csv",
+      "bytes": 734,
+      "sha256": "f8e92cb801ba0dba4d1d8fdb322eba6b141d283e72617ff5fbaf6fe891770c78"
+    },
+    {
+      "path": "revision/grid_resolution/parent_cell_reconciliation.csv",
+      "bytes": 168176,
+      "sha256": "63ce4761aa568822d7e6d56bf2bdb9f58d39fb1601b9e045c971e2c21feee8ac"
+    },
+    {
+      "path": "revision/grid_resolution/record_count_histograms.csv",
+      "bytes": 2716,
+      "sha256": "4625d15d04185674732f32ffbdf5c98a2ce0ed9a3010247957a71bbb44c7fe80"
+    },
+    {
+      "path": "revision/grid_resolution/response_support_comparison.csv",
+      "bytes": 494,
+      "sha256": "4ed9e10e5694392224ee98b9b0faf89186bb7a70cf111ccf71ece1a94d51d162"
+    },
+    {
+      "path": "revision/inventory/annual_record_counts.csv",
+      "bytes": 641,
+      "sha256": "bed7f2824c467b0039d2200a067f0648f130f4a888906507176a523ac05efe84"
+    },
+    {
+      "path": "revision/inventory/audit_inform_inventory.py",
+      "bytes": 28630,
+      "sha256": "1232608a3a115fb09d61fd5cbf8492b738a634f26de39ac381920a3530bf5f2f"
+    },
+    {
+      "path": "revision/inventory/county_record_counts.csv",
+      "bytes": 1244,
+      "sha256": "f02e66570c08fca341df1d2e44de2adccbe9b5ac4fd8434646cb0e90361399df"
+    },
+    {
+      "path": "revision/inventory/duplicate_identifier_audit.csv",
+      "bytes": 902,
+      "sha256": "ce8c290f0baa427f5c779c8f6f0233f3ebf143a9c449e588538b77dbc6a59a71"
+    },
+    {
+      "path": "revision/inventory/filtering_stage_counts.csv",
+      "bytes": 483,
+      "sha256": "e2f6e31b069d9374aa24d91c038871cd48aacb471c4b2e3153cf72db086d7fd7"
+    },
+    {
+      "path": "revision/inventory/fire_size_threshold_feasibility.csv",
+      "bytes": 668,
+      "sha256": "898cc7ef9fc74b6cce3e8aaf4c09eba8497d3f28e3167fe6d3131d8814a556a9"
+    },
+    {
+      "path": "revision/inventory/fire_size_threshold_fold_counts.csv",
+      "bytes": 1647,
+      "sha256": "db08c2f12f70d9143307fc48c51862a8db274a7f3653176e55108f1381ca88fb"
+    },
+    {
+      "path": "revision/inventory/grid_count_verification.csv",
+      "bytes": 78948,
+      "sha256": "e4c5c54a56055c8df6ed1937a5e429b71c4419749afec7e288f5e9388445e5f9"
+    },
+    {
+      "path": "revision/inventory/inclusion_exclusion_criteria.csv",
+      "bytes": 2277,
+      "sha256": "9f380906b97fb8be06c34a70e29b43e5fd96bd910057df615488dce37c4294be"
+    },
+    {
+      "path": "revision/inventory/inventory_field_catalog.csv",
+      "bytes": 15912,
+      "sha256": "e98c51184bcbb781d54e4ac4253774243fd679dbb87cb86c6b717b8424eb5a7a"
+    },
+    {
+      "path": "revision/inventory/record_status_counts.csv",
+      "bytes": 59,
+      "sha256": "898f9679bb05dfed77f6af99ad73d77c077a7afc25fb9527bffe41c0cf10fdf2"
+    },
+    {
+      "path": "revision/inventory/reporting_system_by_year.csv",
+      "bytes": 359,
+      "sha256": "685da779ad15d6290a68585964bfb04e3a5d27dc791ba23bd7086b34612754ad"
+    },
+    {
+      "path": "revision/inventory/size_availability_by_year_and_system.csv",
+      "bytes": 549,
+      "sha256": "82d31b389e186599bbe22b5b0dbd516672fe818ce9b247249d3afcfa31a98cfd"
+    },
+    {
+      "path": "revision/inventory/size_intensity_confidence_fields.csv",
+      "bytes": 9531,
+      "sha256": "38d00c09b5456916e1d62f18a64efc578e7026dc2ba70fd063dbc36ff1fbc782"
+    },
+    {
+      "path": "revision/land_cover/Missouri_NLCD_2021_250m.tif",
+      "bytes": 631784,
+      "sha256": "89a1ad105933615ee9ed8f8d1f903b77e12fe65b8d34dfd0008c21991e4ae598"
+    },
+    {
+      "path": "revision/land_cover/analyze_missouri_land_cover.py",
+      "bytes": 16042,
+      "sha256": "54564142eb344189bf6cc2a2c5427e67c55d7443b8c6a2a0f89df36cdf94b848"
+    },
+    {
+      "path": "revision/land_cover/boundary_pixel_sensitivity.csv",
+      "bytes": 1410,
+      "sha256": "998d968459bd3d3827943f1a6a90ab0e861597d45120e7bcdb704b2a201f7db7"
+    },
+    {
+      "path": "revision/land_cover/dominant_5km_aggregated_comparison.csv",
+      "bytes": 1655,
+      "sha256": "bb072f21761333d9d792421718d15d518ef1d445464eb5e8c4d2900753375e35"
+    },
+    {
+      "path": "revision/land_cover/dominant_5km_class_comparison.csv",
+      "bytes": 3313,
+      "sha256": "1a6d1778f6d89996a0743a04895c6a8f3703c08a43c47852364bd18d8c182435"
+    },
+    {
+      "path": "revision/land_cover/independent_area_verification.csv",
+      "bytes": 1374,
+      "sha256": "5241112bae1fde7d29fef051414560f62c58d19ddd98782db096304c4b53c93a"
+    },
+    {
+      "path": "revision/land_cover/missouri_boundary.gpkg",
+      "bytes": 331776,
+      "sha256": "9d49211afef79c65177fa3fa92ebaec197683790278ea30de6aa19729df10494"
+    },
+    {
+      "path": "revision/land_cover/nlcd_aggregated_areas.csv",
+      "bytes": 692,
+      "sha256": "eeeacf9e3d14eb9b1739cefc5b8926ca2acd8d09ef661e4cd34dd2d7d49fa414"
+    },
+    {
+      "path": "revision/land_cover/nlcd_class_areas.csv",
+      "bytes": 1856,
+      "sha256": "4213dc70612d1e2547ef641423c03886f8464a31f13bd96519577ca499b9c5d6"
+    },
+    {
+      "path": "revision/model_benchmarks/fold_results.csv",
+      "bytes": 2710,
+      "sha256": "0963eecbf833920001bb1656be944d973221056a33b20799cc8ae7348f35d47e"
+    },
+    {
+      "path": "revision/model_benchmarks/inner_tuning.csv",
+      "bytes": 35078,
+      "sha256": "4d0d0904514f734428c09df589942268531734fd756f51e4ea09b4b5ffe7a40e"
+    },
+    {
+      "path": "revision/model_benchmarks/model_summary.csv",
+      "bytes": 1022,
+      "sha256": "fd9c381e5ef1156f23d1e3fa056ef7167df2c5980a28446c2bb95dc2fd0c9423"
+    },
+    {
+      "path": "revision/model_benchmarks/oof_predictions.csv",
+      "bytes": 1005807,
+      "sha256": "9b27c0e8900531b0cc7a3b1f8bd4198ba7b728b5fcc5afbc3f8aa2235e4e6b97"
+    },
+    {
+      "path": "revision/model_benchmarks/paired_contrasts.csv",
+      "bytes": 1443,
+      "sha256": "4b1e32184a5c80cae58ea86aedf5dc42f14397b056e5e4ca4551e416f26655d7"
+    },
+    {
+      "path": "revision/model_benchmarks/run_nested_baselines.py",
+      "bytes": 7647,
+      "sha256": "f148bf6d54ef90a0205ea2a5e104049318609929f2b318cbe05cf713542a45eb"
+    },
+    {
+      "path": "revision/model_benchmarks/summarize_baselines.py",
+      "bytes": 5274,
+      "sha256": "23a0446a08961a645bb73ec754670d6514efbf1521b8028d15568a72a2bcdd87"
+    },
+    {
+      "path": "revision/ozark_vegetation/ozark_vegetation_comparison.csv",
+      "bytes": 1000,
+      "sha256": "f86934a23d1afcd6060d0d93b18c75c91a6e3b8b8f106844409961e39d2cf1dc"
+    },
+    {
+      "path": "revision/ozark_vegetation/summarize_ozark_vegetation.py",
+      "bytes": 4540,
+      "sha256": "3074b6fd78a773b5c0b0ebeefcbeb3b75e744ed1d7c86561ca49d3dfdf16fff6"
+    },
+    {
+      "path": "revision/predictor_attributions/make_paired_maps.py",
+      "bytes": 4548,
+      "sha256": "1db4235f37a350a809187238942a6d1bee8aaf4e83378f191c868c1ce2e44e21"
+    },
+    {
+      "path": "revision/predictor_attributions/paired_map_values.csv",
+      "bytes": 1051663,
+      "sha256": "1697884aed1f481a1e8983c8ec41be53547f8428f9150176349a3eda37b945c9"
+    },
+    {
+      "path": "revision/predictors/categorical_predictor_legends.csv",
+      "bytes": 1493,
+      "sha256": "035ad14c718123c19f4a595a6fdd272485050728b74273475570cf181ebd051d"
+    },
+    {
+      "path": "revision/predictors/continuous_predictor_statistics.csv",
+      "bytes": 1259,
+      "sha256": "fcec261faf701594001425e27d0a51e202d11f02a9d9391182ca9d9b6a69db10"
+    },
+    {
+      "path": "revision/predictors/feature_map_coverage.csv",
+      "bytes": 1510,
+      "sha256": "28d0aadcb8875c5dfc83e34ef7b60964dec59e518f76817ce8b33338b819db39"
+    },
+    {
+      "path": "revision/predictors/make_predictor_maps.py",
+      "bytes": 19868,
+      "sha256": "fb015444e7e1c249d7dacd11d53f4d9c58a6f58f01a5f1001e8c2f39c311037d"
+    },
+    {
+      "path": "revision/predictors/predictor_map_values.csv",
+      "bytes": 1544225,
+      "sha256": "46ee372ea06a4d9d6c842258b457127c058059f524449843821df33830248ac9"
+    },
+    {
+      "path": "revision/repeated_validation/fold_results.csv",
+      "bytes": 78232,
+      "sha256": "353b236cd690f807d3600a0862aace29f8dc3e76139abce3ebc4372953ee10dc"
+    },
+    {
+      "path": "revision/repeated_validation/held_out_scores.npz",
+      "bytes": 4081225,
+      "sha256": "283b849d77e8ca1da412cc9c767bdb71d4289d2904886b1d8282fb95a11a6fa5"
+    },
+    {
+      "path": "revision/repeated_validation/partition_summary.csv",
+      "bytes": 864,
+      "sha256": "25a7d2c56600ebfdadcc75d9588b3eff655166c24cef59ddf88ad6011f36a213"
+    },
+    {
+      "path": "revision/repeated_validation/run_repeated_cv.py",
+      "bytes": 9441,
+      "sha256": "458cfc5d74626372ff6b90b96adea8452d10ef431455b138e9e58e02c660ebd3"
+    },
+    {
+      "path": "revision/repeated_validation/seed_results.csv",
+      "bytes": 10039,
+      "sha256": "e32c6f25ad5fdd0b4b970e8bffea98ea1d613cfa3c47d3b38d38f6663924b58c"
+    },
+    {
+      "path": "revision/repeated_validation/table_3_fold_statistics.csv",
+      "bytes": 1612,
+      "sha256": "5352662e1af3fef0f46be47d2d390abdcdf46b1f5014f5982107968a668af859"
+    },
+    {
+      "path": "revision/reporting/county_record_creation.csv",
+      "bytes": 2393,
+      "sha256": "3aec2bcb639cb12c989e851756b38bf484ce19c2c80775f666184a0ec73dddbe"
+    },
+    {
+      "path": "revision/screening/check_screening_comparison.py",
+      "bytes": 2121,
+      "sha256": "24f3426ad1f94d8d2de90687a391632b04d4f7cdca70f763ff21fc817a323b44"
+    },
+    {
+      "path": "revision/screening/screening_by_fold.csv",
+      "bytes": 613,
+      "sha256": "46139a0ce5312dae00bd678862b2e0e8f96fa4dbbc71cb879ed5c36ce9baecf7"
+    },
+    {
+      "path": "revision/shap/mean_shap_contributions.csv",
+      "bytes": 2944,
+      "sha256": "b7de2717804e0716a6234804101b33e6e288133aac8a0f3b1f0fd7eab9863221"
+    },
+    {
+      "path": "revision/shap/summarize_shap.py",
+      "bytes": 2905,
+      "sha256": "a6ec35b24b2f262edf4e92cd89a52ead21ccde34a17617ff7d8fbddba90740fb"
+    },
+    {
+      "path": "revision/size_sensitivity/cell_size_labels.csv",
+      "bytes": 100163,
+      "sha256": "f7b06fc2a3b18d733188ea57590cb4e1d25c7e151488d07e0fc03a95a7213b66"
+    },
+    {
+      "path": "revision/size_sensitivity/fold_results.csv",
+      "bytes": 10690,
+      "sha256": "94a00388759dec6aaf986db5f059b3124931200d8166811acebf34ff371bd9eb"
+    },
+    {
+      "path": "revision/size_sensitivity/label_counts.csv",
+      "bytes": 469,
+      "sha256": "430a8b91d737bbaf411be07511f12b8080310dffc92d0950742e5157c6f09d31"
+    },
+    {
+      "path": "revision/size_sensitivity/model_summary.csv",
+      "bytes": 3146,
+      "sha256": "3e761c2aeb2479720495cf9ed11e7632a85bff37816a3a08a5571768df028160"
+    },
+    {
+      "path": "revision/size_sensitivity/oof_predictions.csv",
+      "bytes": 1918822,
+      "sha256": "cd880ee09a667e2cbb464185e1e0b45b6e39093b38bc7abd6aa9425c47a89893"
+    },
+    {
+      "path": "revision/size_sensitivity/paired_contrasts.csv",
+      "bytes": 3232,
+      "sha256": "db6a13f32d4aa68022b38b0253002fdc1e5d04df112eb1480ce94e6e8e7fa725"
+    },
+    {
+      "path": "revision/size_sensitivity/prepare_labels.py",
+      "bytes": 4242,
+      "sha256": "a34c82b3b8798de700c6b240cc63e4d31c7203bee71c9da5cd9282c93139cb19"
+    },
+    {
+      "path": "revision/size_sensitivity/run_nested_rf.py",
+      "bytes": 7492,
+      "sha256": "a9c4b814c8593eca0f5e1130bf7d26770f4d5be40041c6f8528e8a0969834bf2"
+    },
+    {
+      "path": "revision/size_sensitivity/summarize_results.py",
+      "bytes": 6544,
+      "sha256": "966af0db82290ccac173ad73a22746103689c5c486b9405ec88ee31bbd77c74a"
+    },
+    {
+      "path": "revision/spatial_transfer/block_adjacency.csv",
+      "bytes": 2398,
+      "sha256": "ad4565d63c259458368da11e39451c2b0d68961f1377b472e4943c75ccb4db39"
+    },
+    {
+      "path": "revision/spatial_transfer/cell_distances.csv",
+      "bytes": 1074723,
+      "sha256": "dd5d0b4325355063fa709d44725650018939da7fc1f0401747c9afeb721e44ef"
+    },
+    {
+      "path": "revision/spatial_transfer/ecoregion_fold_coverage.csv",
+      "bytes": 1475,
+      "sha256": "6a0f486d89121f62bf0ead7f6d5aebcd6e375ae686c5bab720c34d54cfbd72d9"
+    },
+    {
+      "path": "revision/spatial_transfer/fold_distances.csv",
+      "bytes": 2386,
+      "sha256": "d0db0a2c6e8facb447969c089bb0c5b1c466ee9e3bd3af057ea73605ebcae4d0"
+    },
+    {
+      "path": "revision/spatial_transfer/moran_distance_bands.csv",
+      "bytes": 2283,
+      "sha256": "d080e08d8f2ab3c64d04af7f764b51cf18745cf713cf72eb7cd70d641c2f755a"
+    },
+    {
+      "path": "revision/spatial_transfer/moran_rook.csv",
+      "bytes": 569,
+      "sha256": "3fe8d5ee821a226c6e3548604622b9b9aa81240941f9e17f6c11b68d49103419"
+    },
+    {
+      "path": "revision/spatial_transfer/moran_within_fold.csv",
+      "bytes": 864,
+      "sha256": "d1df873c67b004006e81b0bf5cf861d9a16cd1bf4bf93c9b9389070242d4e7fc"
+    },
+    {
+      "path": "revision/spatial_transfer/plot_diagnostics.py",
+      "bytes": 3167,
+      "sha256": "1072a82023b5fea8cd812cb42837c0b37dffd2230586a8edd80f769a6be9efbf"
+    },
+    {
+      "path": "revision/spatial_transfer/regional_predictions.csv",
+      "bytes": 507600,
+      "sha256": "816a29925c367277afd4e58126e981599af5141e43e9144e1492cfb4a4d20530"
+    },
+    {
+      "path": "revision/spatial_transfer/regional_uncertainty.csv",
+      "bytes": 1019,
+      "sha256": "65d17f3d105c6f9b320ee6ba1274a66fbdf856ee253652c68923b84b547539ec"
+    },
+    {
+      "path": "revision/spatial_transfer/regional_validation.csv",
+      "bytes": 4669,
+      "sha256": "984045bc35bf04e740f6297a03050f0d0b4144d5a06a64061a6740d28444f606"
+    },
+    {
+      "path": "revision/spatial_transfer/regional_validation.py",
+      "bytes": 7431,
+      "sha256": "964e8cfc773746f5e5ef22e060f59c070f099477d73369c516f2a7cf54814478"
+    },
+    {
+      "path": "revision/spatial_transfer/spatial_diagnostics.py",
+      "bytes": 11705,
+      "sha256": "de8a445a893840983cfbad41b9e729c4d5161638a1909f379c8a38cc029f5bbe"
+    },
+    {
+      "path": "revision/vegetation/canopy_decile_summaries.csv",
+      "bytes": 1270,
+      "sha256": "1ed42a91a7b83882f5a715d1ee8eb388d3958a225c27f0973130ac04319a078a"
+    },
+    {
+      "path": "revision/vegetation/feature_shap_summary.csv",
+      "bytes": 3753,
+      "sha256": "d706a8a3c40525507d88beddff9cc04b8261dce0faff191eb751d49315a3bda4"
+    },
+    {
+      "path": "revision/vegetation/fuel_indicator_shap.csv",
+      "bytes": 2264,
+      "sha256": "f1c9a94b73ff83d5cbce880b1bc2a511f609172773c75a001c279ffaea7f1272"
+    },
+    {
+      "path": "revision/vegetation/landcover_indicator_shap.csv",
+      "bytes": 2300,
+      "sha256": "661d1392267285c7708cdbda029af9ebca61952dab96c1c0cfa3e32f5b856508"
+    },
+    {
+      "path": "revision/vegetation/landcover_representation.csv",
+      "bytes": 1277,
+      "sha256": "d2d94ab053f1204329080f066aef0f1745e911f41e403a7d9addce96f5393287"
+    },
+    {
+      "path": "revision/vegetation/predictor_spearman_correlations.csv",
+      "bytes": 21269,
+      "sha256": "248f86d7653a921889c366bad82ebcafb84e91b78e84520b52eece9528a09a08"
+    },
+    {
+      "path": "revision/vegetation/reproduce_analysis.py",
+      "bytes": 12428,
+      "sha256": "41757020f767797827186d1c6f8f4fa357a531c653cade7fa262e48337f8993c"
+    },
+    {
+      "path": "revision/vegetation/seasonality_summary.csv",
+      "bytes": 226,
+      "sha256": "d7342b2be6fa0422fbf408ff791885441ce90313a616af244b7c2b3f6ab62916"
+    },
+    {
+      "path": "revision/verify_results.py",
+      "bytes": 2450,
+      "sha256": "7efb04beea1928b1afcc396252e060b6c71947588c1ab0ba18f92549adfd2323"
     },
     {
       "path": "scripts/make_paper_figures.py",

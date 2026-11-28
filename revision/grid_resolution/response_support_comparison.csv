@@ -1,0 +1,3 @@
+support,retained_cells,positive_cells,zero_cells,positive_percent,assigned_records,mean_records_per_cell,maximum_records_in_cell,represented_area_km2,minimum_clipped_cell_area_m2,nominal_full_cell_area_km2,fitted_models
+reconstructed_5km_counting_grid,7229,2988,4241,41.33351777562595,11369,1.57269331857795,136,179173.0113704823,9255076.999294205,25,0
+aligned_1km_inventory_diagnostic,179847,8152,171695,4.532741719350337,11369,0.06321484372828015,105,179173.0113704823,0.5248615197151955,1,0

@@ -1,0 +1,16 @@
+criterion,role,population,denominator,affected_records,records_removed_locally,explanation
+IncidentTypeCategory = WF,observed source scope,original,16199,0,0,All local records are WF; no explicit incident-type filtering step in the preserved notebook; upstream count unknown
+Prescribed fire RX,not represented in local source,original,16199,0,0,RX is not included in the analysis; number omitted before the local export cannot be counted
+POOState = US-MO,observed source scope,original,16199,0,0,All local records carry US-MO; upstream other-state exclusion count unknown
+"Non-null, non-empty point geometry",applied filter,original,16199,0,0,Cell 49
+Intersects Missouri boundary,diagnostic only,usable original,16199,0,0,Cell 50 computes a flag but never subsets by it; all geometries intersect the supplied boundary
+CalendarYear < 2021,applied date exclusion,usable original,16199,4637,4637,"Administrative year, not a UTC-date filter"
+CalendarYear > 2025,applied date exclusion,usable original,16199,128,128,128 records from 2026
+Missing CalendarYear,date inclusion requirement,usable original,16199,0,0,"between(2021,2025) would exclude nulls; none observed"
+Missing InitialLatitude or InitialLongitude,diagnostic; no attribute-based exclusion,selected,11434,40,0,Usable stored point geometry retained; 66 such rows in the full inventory
+Missing IncidentSize,no size exclusion,selected,11434,23,0,Size is not required for baseline labels
+IncidentSize = 0,no size exclusion,selected,11434,27,0,Positive-size subsetting in cell 19 was only for a histogram
+Status = Incomplete,no certification/status exclusion,selected,11434,7245,0,Provider workflow status; not equivalent to a missing location or a false detection
+Repeated nonblank UniqueFireIdentifier,inspected; not removed,selected,11434,4,0,"Two groups of two rows; two excess records if collapsed by this identifier, but no such rule was applied"
+"Quantitative intensity, confidence or FRP",no field and no threshold,selected,11434,,0,Not satellite active-fire detections; affected count N/A because the attributes do not exist
+Not within any retained 5-km square,applied spatial-join exclusion,selected,11434,65,65,65 valid in-state points in squares rejected by the centroid rule; 0 are retained-cell boundary cases

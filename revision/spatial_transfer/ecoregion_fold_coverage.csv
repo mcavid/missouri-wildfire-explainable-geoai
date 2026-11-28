@@ -1,0 +1,31 @@
+ecoregion_code,ecoregion_name,outer_fold,test_cells,training_cells,test_positive,training_positive
+39,Ozark Highlands,1,722,2482,343,1410
+39,Ozark Highlands,2,646,2558,391,1362
+39,Ozark Highlands,3,510,2694,288,1465
+39,Ozark Highlands,4,631,2573,351,1402
+39,Ozark Highlands,5,695,2509,380,1373
+40,Central Irregular Plains,1,445,1815,168,534
+40,Central Irregular Plains,2,407,1853,104,598
+40,Central Irregular Plains,3,720,1540,227,475
+40,Central Irregular Plains,4,489,1771,150,552
+40,Central Irregular Plains,5,199,2061,53,649
+47,Western Corn Belt Plains,1,111,447,39,131
+47,Western Corn Belt Plains,2,216,342,55,115
+47,Western Corn Belt Plains,3,26,532,8,162
+47,Western Corn Belt Plains,4,162,396,44,126
+47,Western Corn Belt Plains,5,43,515,24,146
+72,Interior River Valleys and Hills,1,115,678,38,233
+72,Interior River Valleys and Hills,2,113,680,41,230
+72,Interior River Valleys and Hills,3,218,575,76,195
+72,Interior River Valleys and Hills,4,83,710,11,260
+72,Interior River Valleys and Hills,5,264,529,105,166
+73,Mississippi Alluvial Plain,1,69,308,17,57
+73,Mississippi Alluvial Plain,2,41,336,6,68
+73,Mississippi Alluvial Plain,3,0,377,0,74
+73,Mississippi Alluvial Plain,4,56,321,24,50
+73,Mississippi Alluvial Plain,5,211,166,27,47
+74,Mississippi Valley Loess Plains,1,0,37,0,18
+74,Mississippi Valley Loess Plains,2,0,37,0,18
+74,Mississippi Valley Loess Plains,3,0,37,0,18
+74,Mississippi Valley Loess Plains,4,26,11,13,5
+74,Mississippi Valley Loess Plains,5,11,26,5,13

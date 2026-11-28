@@ -2,6 +2,8 @@
 
 Research materials for **From Random to Spatial Validation: An Explainable GeoAI Framework for Wildfire Susceptibility Mapping**, by Mehdi Javid and Reda Amer.
 
+The [revised study materials](revision/README.md) include the analysis scripts, numerical results, and final figures for the revised paper. The original analysis package is retained below.
+
 Prepared for MDPI *Remote Sensing*. This checkout contains the processed inputs,
 analysis code, saved estimators/predictions, and figures supporting the paper.
 It does not assert that the paper has been submitted or published.

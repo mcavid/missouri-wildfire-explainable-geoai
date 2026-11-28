@@ -1,0 +1,22 @@
+predictor,code,label,color,modeling_cells,percent_modeling_cells
+landcover,11,Open water,#466b9f,29,0.40116198644349155
+landcover,22,"Developed, low intensity",#d99282,84,1.1619864434914926
+landcover,23,"Developed, medium intensity",#eb0000,23,0.31816295476552775
+landcover,24,"Developed, high intensity",#ab0000,6,0.08299903167796376
+landcover,41,Deciduous forest,#68ab5f,2692,37.23889887951307
+landcover,42,Evergreen forest,#1c5f2c,2,0.027666343892654585
+landcover,43,Mixed forest,#b5c58f,2,0.027666343892654585
+landcover,81,Pasture/hay,#dcd939,2488,34.4169318024623
+landcover,82,Cultivated crops,#ab6c28,1874,25.923364227417345
+landcover,90,Woody wetlands,#b8d9eb,23,0.31816295476552775
+landcover,95,Emergent herbaceous wetlands,#6c9fb8,6,0.08299903167796376
+fbfm40,91,NB1 · Urban/developed,#747b82,205,2.835800248997095
+fbfm40,93,NB3 · Agricultural,#e2c044,1943,26.87785309171393
+fbfm40,98,NB8 · Open water,#4a90c2,58,0.8023239728869831
+fbfm40,102,"GR2 · Low-load, dry-climate grass",#b4d672,2926,40.47586111495366
+fbfm40,103,"GR3 · Low-load, very coarse, humid-climate grass",#78b8a0,2,0.027666343892654585
+fbfm40,182,TL2 · Low-load broadleaf litter,#c5b598,93,1.2864849910084382
+fbfm40,185,TL5 · High-load conifer litter,#8064a2,1,0.013833171946327293
+fbfm40,186,TL6 · Moderate-load broadleaf litter,#7aa06f,168,2.323972886982985
+fbfm40,188,TL8 · Long-needle litter,#b87e50,317,4.385115506985752
+fbfm40,189,TL9 · Very-high-load broadleaf litter,#215a3c,1516,20.971088670632177

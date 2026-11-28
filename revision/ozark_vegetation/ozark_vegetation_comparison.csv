@@ -1,0 +1,7 @@
+region,predictor,cells,cells_with_report,very_high_map_cells,mean_signed_shap,q25_predictor,lower_quartile_cells,lower_quartile_cells_with_report,lower_quartile_percent_with_report,q75_predictor,upper_quartile_cells,upper_quartile_cells_with_report,upper_quartile_percent_with_report
+Missouri model grid,canopy,7229,2988,1446,-0.001596416447,10.7575,1808,505,27.93141593,42.6775,1808,1035,57.24557522
+Missouri model grid,ndvi,7229,2988,1446,-0.002746407214,0.6581457,1808,504,27.87610619,0.7523314,1808,1041,57.57743363
+Ozark Highlands,canopy,3204,1753,1327,0.01955123072,27.86,801,390,48.68913858,60.163125,801,485,60.54931336
+Ozark Highlands,ndvi,3204,1753,1327,0.02323106016,0.7307975875,801,385,48.06491885,0.7807047125,801,479,59.80024969
+Other Missouri ecoregions combined,canopy,4025,1235,119,-0.018430469,7.1175,1009,242,23.98414272,22.18,1008,334,33.13492063
+Other Missouri ecoregions combined,ndvi,4025,1235,119,-0.02342511665,0.6280397,1007,225,22.34359484,0.70112365,1007,354,35.15392254

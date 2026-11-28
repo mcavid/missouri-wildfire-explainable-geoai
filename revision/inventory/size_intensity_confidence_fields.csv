@@ -1,0 +1,73 @@
+field,present_in_original,units,population,denominator,null_count,null_percent,zero_count,negative_count,minimum,maximum,analyst_threshold_used,interpretation
+IncidentSize,True,acres,original,16199,36,0.2222359405,30,0,0,4761,False,Reported incident size; not necessarily final burned area
+IncidentSize,True,acres,selected,11434,23,0.2011544516,27,0,0,4150.803,False,Reported incident size; not necessarily final burned area
+IncidentSize,True,acres,assigned,11369,23,0.2023045123,27,0,0,4150.803,False,Reported incident size; not necessarily final burned area
+CalculatedAcres,True,acres,original,16199,12830,79.2024199,2346,0,0,3185.7,False,Perimeter-derived area; not interchangeable with reported incident size
+CalculatedAcres,True,acres,selected,11434,8512,74.4446388,2343,0,0,3185.7,False,Perimeter-derived area; not interchangeable with reported incident size
+CalculatedAcres,True,acres,assigned,11369,8459,74.40408127,2331,0,0,3185.7,False,Perimeter-derived area; not interchangeable with reported incident size
+DiscoveryAcres,True,acres,original,16199,16199,100,0,0,,,False,Reported size at discovery
+DiscoveryAcres,True,acres,selected,11434,11434,100,0,0,,,False,Reported size at discovery
+DiscoveryAcres,True,acres,assigned,11369,11369,100,0,0,,,False,Reported size at discovery
+FinalAcres,True,acres,original,16199,16199,100,0,0,,,False,Reported final area
+FinalAcres,True,acres,selected,11434,11434,100,0,0,,,False,Reported final area
+FinalAcres,True,acres,assigned,11369,11369,100,0,0,,,False,Reported final area
+FireBehaviorGeneral,True,categorical; no physical unit,original,16199,16199,100,,,,,False,"General behavior, not a numerical intensity measurement"
+FireBehaviorGeneral,True,categorical; no physical unit,selected,11434,11434,100,,,,,False,"General behavior, not a numerical intensity measurement"
+FireBehaviorGeneral,True,categorical; no physical unit,assigned,11369,11369,100,,,,,False,"General behavior, not a numerical intensity measurement"
+FireMgmtComplexity,True,categorical; no physical unit,original,16199,16133,99.59256744,,,,,False,"Management complexity, not fire intensity"
+FireMgmtComplexity,True,categorical; no physical unit,selected,11434,11375,99.4839951,,,,,False,"Management complexity, not fire intensity"
+FireMgmtComplexity,True,categorical; no physical unit,assigned,11369,11310,99.48104495,,,,,False,"Management complexity, not fire intensity"
+AcresBIA,True,acres,original,16199,246,1.51861226,15947,0,0,40,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBIA,True,acres,selected,11434,179,1.565506384,11255,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBIA,True,acres,assigned,11369,179,1.574456856,11190,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBLM,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBLM,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBLM,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBOR,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBOR,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresBOR,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresDOD,True,acres,original,16199,1,0.006173220569,16188,0,0,101.74,False,"Area attributed to an ownership/agency category, not intensity"
+AcresDOD,True,acres,selected,11434,0,0,11425,0,0,82.133,False,"Area attributed to an ownership/agency category, not intensity"
+AcresDOD,True,acres,assigned,11369,0,0,11360,0,0,82.133,False,"Area attributed to an ownership/agency category, not intensity"
+AcresDOE,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresDOE,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresDOE,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresNPS,True,acres,original,16199,1,0.006173220569,16013,0,0,444,False,"Area attributed to an ownership/agency category, not intensity"
+AcresNPS,True,acres,selected,11434,0,0,11419,0,0,32.41,False,"Area attributed to an ownership/agency category, not intensity"
+AcresNPS,True,acres,assigned,11369,0,0,11354,0,0,32.41,False,"Area attributed to an ownership/agency category, not intensity"
+AcresUSFS,True,acres,original,16199,1,0.006173220569,15482,0,0,3185.7,False,"Area attributed to an ownership/agency category, not intensity"
+AcresUSFS,True,acres,selected,11434,0,0,10871,0,0,3185.7,False,"Area attributed to an ownership/agency category, not intensity"
+AcresUSFS,True,acres,assigned,11369,0,0,10806,0,0,3185.7,False,"Area attributed to an ownership/agency category, not intensity"
+AcresUSFWS,True,acres,original,16199,1,0.006173220569,16153,0,0,600,False,"Area attributed to an ownership/agency category, not intensity"
+AcresUSFWS,True,acres,selected,11434,0,0,11431,0,0,39.62,False,"Area attributed to an ownership/agency category, not intensity"
+AcresUSFWS,True,acres,assigned,11369,0,0,11366,0,0,39.62,False,"Area attributed to an ownership/agency category, not intensity"
+AcresForeign,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresForeign,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresForeign,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresTribal,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresTribal,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresTribal,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresCity,True,acres,original,16199,1,0.006173220569,16197,0,0,0.971,False,"Area attributed to an ownership/agency category, not intensity"
+AcresCity,True,acres,selected,11434,0,0,11433,0,0,0.971,False,"Area attributed to an ownership/agency category, not intensity"
+AcresCity,True,acres,assigned,11369,0,0,11368,0,0,0.971,False,"Area attributed to an ownership/agency category, not intensity"
+AcresCounty,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresCounty,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresCounty,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresState,True,acres,original,16199,1,0.006173220569,16136,0,0,511.03,False,"Area attributed to an ownership/agency category, not intensity"
+AcresState,True,acres,selected,11434,0,0,11397,0,0,511.03,False,"Area attributed to an ownership/agency category, not intensity"
+AcresState,True,acres,assigned,11369,0,0,11332,0,0,511.03,False,"Area attributed to an ownership/agency category, not intensity"
+AcresPrivate,True,acres,original,16199,1,0.006173220569,13280,0,0,2125.372,False,"Area attributed to an ownership/agency category, not intensity"
+AcresPrivate,True,acres,selected,11434,0,0,8717,0,0,2125.372,False,"Area attributed to an ownership/agency category, not intensity"
+AcresPrivate,True,acres,assigned,11369,0,0,8664,0,0,2125.372,False,"Area attributed to an ownership/agency category, not intensity"
+AcresANCSA,True,acres,original,16199,1,0.006173220569,16198,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresANCSA,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresANCSA,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresOtherLocal,True,acres,original,16199,1,0.006173220569,16197,0,0,3.78,False,"Area attributed to an ownership/agency category, not intensity"
+AcresOtherLocal,True,acres,selected,11434,0,0,11433,0,0,3.78,False,"Area attributed to an ownership/agency category, not intensity"
+AcresOtherLocal,True,acres,assigned,11369,0,0,11368,0,0,3.78,False,"Area attributed to an ownership/agency category, not intensity"
+AcresOtherFederal,True,acres,original,16199,1,0.006173220569,16196,0,0,0.8,False,"Area attributed to an ownership/agency category, not intensity"
+AcresOtherFederal,True,acres,selected,11434,0,0,11434,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+AcresOtherFederal,True,acres,assigned,11369,0,0,11369,0,0,0,False,"Area attributed to an ownership/agency category, not intensity"
+satellite_detection_confidence,False,N/A: no such field,original,16199,,,,,,,False,No corresponding attribute in the preserved inventory; missingness N/A
+fire_radiative_power_FRP,False,N/A: no such field,original,16199,,,,,,,False,No corresponding attribute in the preserved inventory; missingness N/A
+quantitative_fire_intensity,False,N/A: no such field,original,16199,,,,,,,False,No corresponding attribute in the preserved inventory; missingness N/A

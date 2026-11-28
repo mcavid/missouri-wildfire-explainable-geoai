@@ -1,0 +1,16 @@
+population,field,denominator,null_count,blank_count,repeated_nonblank_groups,rows_in_repeated_nonblank_groups,nonblank_duplicate_excess,pandas_duplicated_excess_including_blank,records_removed_by_historical_pipeline
+original,OBJECTID,16199,0,0,0,0,0,0,0
+original,GlobalID,16199,0,0,0,0,0,0,0
+original,FORID,16199,0,0,1,2,1,1,0
+original,UniqueFireIdentifier,16199,0,3710,5,10,5,3714,0
+original,LocalIncidentIdentifier,16199,0,0,2576,12175,9599,9599,0
+selected,OBJECTID,11434,0,0,0,0,0,0,0
+selected,GlobalID,11434,0,0,0,0,0,0,0
+selected,FORID,11434,0,0,1,2,1,1,0
+selected,UniqueFireIdentifier,11434,0,0,2,4,2,2,0
+selected,LocalIncidentIdentifier,11434,0,0,2328,7540,5212,5212,0
+assigned,OBJECTID,11369,0,0,0,0,0,0,0
+assigned,GlobalID,11369,0,0,0,0,0,0,0
+assigned,FORID,11369,0,0,1,2,1,1,0
+assigned,UniqueFireIdentifier,11369,0,0,2,4,2,2,0
+assigned,LocalIncidentIdentifier,11369,0,0,2324,7509,5185,5185,0

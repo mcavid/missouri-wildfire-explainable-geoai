@@ -1,0 +1,51 @@
+susceptibility_class,category_code,category_name,cells,group_cells,percent_cells
+Very Low,102,"GR2: Low-load, dry-climate grass",411,1446,28.4232365145228
+Very Low,103,"GR3: Low-load, very coarse, humid-climate grass",1,1446,0.0691562932226833
+Very Low,182,TL2: Low-load broadleaf litter,27,1446,1.86721991701245
+Very Low,185,TL5: High-load conifer litter,0,1446,0
+Very Low,186,TL6: Moderate-load broadleaf litter,10,1446,0.691562932226833
+Very Low,188,TL8: Long-needle litter,0,1446,0
+Very Low,189,TL9: Very-high-load broadleaf litter,39,1446,2.69709543568465
+Very Low,91,NB1: Urban/developed,152,1446,10.5117565698479
+Very Low,93,NB3: Agricultural,797,1446,55.1175656984786
+Very Low,98,NB8: Open water,9,1446,0.622406639004149
+Low,102,"GR2: Low-load, dry-climate grass",663,1446,45.850622406639
+Low,103,"GR3: Low-load, very coarse, humid-climate grass",0,1446,0
+Low,182,TL2: Low-load broadleaf litter,28,1446,1.93637621023513
+Low,185,TL5: High-load conifer litter,0,1446,0
+Low,186,TL6: Moderate-load broadleaf litter,69,1446,4.77178423236515
+Low,188,TL8: Long-needle litter,13,1446,0.899031811894882
+Low,189,TL9: Very-high-load broadleaf litter,105,1446,7.26141078838174
+Low,91,NB1: Urban/developed,14,1446,0.968188105117566
+Low,93,NB3: Agricultural,544,1446,37.6210235131397
+Low,98,NB8: Open water,10,1446,0.691562932226833
+Moderate,102,"GR2: Low-load, dry-climate grass",757,1445,52.3875432525952
+Moderate,103,"GR3: Low-load, very coarse, humid-climate grass",1,1445,0.069204152249135
+Moderate,182,TL2: Low-load broadleaf litter,15,1445,1.03806228373702
+Moderate,185,TL5: High-load conifer litter,0,1445,0
+Moderate,186,TL6: Moderate-load broadleaf litter,23,1445,1.5916955017301
+Moderate,188,TL8: Long-needle litter,32,1445,2.21453287197232
+Moderate,189,TL9: Very-high-load broadleaf litter,198,1445,13.7024221453287
+Moderate,91,NB1: Urban/developed,12,1445,0.830449826989619
+Moderate,93,NB3: Agricultural,400,1445,27.681660899654
+Moderate,98,NB8: Open water,7,1445,0.484429065743945
+High,102,"GR2: Low-load, dry-climate grass",731,1446,50.5532503457815
+High,103,"GR3: Low-load, very coarse, humid-climate grass",0,1446,0
+High,182,TL2: Low-load broadleaf litter,13,1446,0.899031811894882
+High,185,TL5: High-load conifer litter,1,1446,0.0691562932226833
+High,186,TL6: Moderate-load broadleaf litter,33,1446,2.28215767634855
+High,188,TL8: Long-needle litter,84,1446,5.80912863070539
+High,189,TL9: Very-high-load broadleaf litter,394,1446,27.2475795297372
+High,91,NB1: Urban/developed,19,1446,1.31396957123098
+High,93,NB3: Agricultural,158,1446,10.926694329184
+High,98,NB8: Open water,13,1446,0.899031811894882
+Very High,102,"GR2: Low-load, dry-climate grass",364,1446,25.1728907330567
+Very High,103,"GR3: Low-load, very coarse, humid-climate grass",0,1446,0
+Very High,182,TL2: Low-load broadleaf litter,10,1446,0.691562932226833
+Very High,185,TL5: High-load conifer litter,0,1446,0
+Very High,186,TL6: Moderate-load broadleaf litter,33,1446,2.28215767634855
+Very High,188,TL8: Long-needle litter,188,1446,13.0013831258645
+Very High,189,TL9: Very-high-load broadleaf litter,780,1446,53.9419087136929
+Very High,91,NB1: Urban/developed,8,1446,0.553250345781466
+Very High,93,NB3: Agricultural,44,1446,3.04287690179806
+Very High,98,NB8: Open water,19,1446,1.31396957123098

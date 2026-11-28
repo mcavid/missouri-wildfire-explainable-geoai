@@ -1,0 +1,18 @@
+row_type,nlcd_code,land_cover_class,aggregated_category,area_km2,percent_missouri_area,percent_classified_area,intersecting_raster_pixels
+NLCD class,11,Open water,Open water,2375.1833833988,1.3155281331,1.3157285937,40175
+NLCD class,12,Perennial ice/snow,"Other (barren, shrub/scrub, ice/snow)",0.0000000000,0.0000000000,0.0000000000,0
+NLCD class,21,"Developed, open space",Developed land,2603.6347277435,1.4420590665,1.4422788079,41702
+NLCD class,22,"Developed, low intensity",Developed land,2737.4662797417,1.5161835206,1.5164145572,43844
+NLCD class,23,"Developed, medium intensity",Developed land,1440.2366850216,0.7976949867,0.7978165397,23073
+NLCD class,24,"Developed, high intensity",Developed land,497.1275822869,0.2753409799,0.2753829364,7970
+NLCD class,31,Barren land (rock/sand/clay),"Other (barren, shrub/scrub, ice/snow)",209.2806384209,0.1159129731,0.1159306359,3362
+NLCD class,41,Deciduous forest,Forest,63588.0615018637,35.2191264131,35.2244931148,1017959
+NLCD class,42,Evergreen forest,Forest,1291.4642204703,0.7152953017,0.7154042987,20687
+NLCD class,43,Mixed forest,Forest,2238.2419107142,1.2396812064,1.2398701094,35850
+NLCD class,52,Shrub/scrub,"Other (barren, shrub/scrub, ice/snow)",528.2550864080,0.2925813781,0.2926259618,8464
+NLCD class,71,Grassland/herbaceous,Grassland/herbaceous,455.5722404967,0.2523249797,0.2523634291,7305
+NLCD class,81,Pasture/hay,Pasture/hay,56997.6038451834,31.5689103844,31.5737208650,912670
+NLCD class,82,Cultivated crops,Cultivated crops,42057.8976046369,23.2943476719,23.2978972720,673647
+NLCD class,90,Woody wetlands,Wetlands,2932.0671543404,1.6239659037,1.6242133641,47383
+NLCD class,95,Emergent herbaceous wetlands,Wetlands,570.1968272727,0.3158113908,0.3158595142,9155
+Coverage accounting,0,Unclassified/background or NoData (not an NLCD class),Unclassified/NoData,27.5080439001,0.0152357102,,1094

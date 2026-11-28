@@ -1,0 +1,13 @@
+quantity,area_km2,percent_denominator,percent
+2010 Census total including water,180540.000000,,
+Study boundary including water,180549.797732,,
+Nominal total of retained full squares,180725.000000,,
+Nominal excess over 2010 Census total,185.000000,2010 Census total,0.102470
+Nominal excess over study boundary,175.202268,Study boundary,0.097038
+Union of saved map polygons before intersection with study boundary,179172.977274,,
+Saved mapped footprint inside study boundary,179172.890538,Study boundary,99.237381
+Study boundary outside saved mapped footprint,1376.907194,Study boundary,0.762619
+Saved mapped footprint outside study boundary,0.086737,,
+Reconstructed retained full squares inside state,179173.011370,Study boundary,99.237448
+Reconstructed retained full squares outside state,1551.988630,,
+State inside squares rejected by centroid rule,1376.786361,Study boundary,0.762552

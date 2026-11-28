@@ -1,0 +1,11 @@
+design,fold,test_cells,test_positive,selected,score_cutoff,selected_positive,min_positive_over_ties,max_positive_over_ties
+rf_random,1,1446,597,289,0.594,208,208,208
+rf_random,2,1446,598,289,0.576,221,220,222
+rf_random,3,1446,598,289,0.598,200,199,201
+rf_random,4,1446,598,289,0.614,208,207,209
+rf_random,5,1445,597,289,0.576,217,217,218
+rf_grouped_baseline,1,1447,629,289,0.558,181,180,181
+rf_grouped_baseline,2,1445,647,289,0.554,178,178,178
+rf_grouped_baseline,3,1447,533,289,0.618,169,168,169
+rf_grouped_baseline,4,1446,575,289,0.59,153,151,153
+rf_grouped_baseline,5,1444,604,289,0.546,194,194,195

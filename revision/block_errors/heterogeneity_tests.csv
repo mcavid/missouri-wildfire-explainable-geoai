@@ -1,0 +1,3 @@
+reference,blocks,strata,pearson_x2,nominal_df,simulated_95th_percentile,simulations,at_least_observed,p_mc,seed
+common_statewide_rate,89,1,1630.483363032027,88,109.76352694493029,99999,0,1e-05,20261122
+rates_within_outer_folds,89,5,1621.0382405907853,84,105.25351167591833,99999,0,1e-05,20261123

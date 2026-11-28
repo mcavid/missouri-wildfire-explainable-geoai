@@ -1,0 +1,5 @@
+outcome,eligible_records,assigned_records,positive_cells,no_qualifying_report_cells,positive_fraction,positive_blocks,size_null_selected,size_zero_selected,additional_positive_cells_if_all_null_sizes_qualify
+any_size,11434,11369,2988,4241,0.4133351777562595,89,23,27,0
+ge1_acre,6084,6059,2447,4782,0.3384977175266289,87,23,27,10
+ge10_acres,2096,2091,1259,5970,0.1741596348042606,81,23,27,10
+ge10_lower_duplicate_size,2095,2090,1258,5971,0.17402130308479735,81,23,27,10

@@ -1,0 +1,5 @@
+stage,criterion,records_remaining,records_excluded_at_stage,evidence
+1,Preserved local inventory,16199,0,Original GPKG layer Incidents; upstream export exclusions not recoverable
+2,"Non-null, non-empty geometry",16199,0,"Actual geometry filter, original notebook cell 49"
+3,CalendarYear 2021 through 2025 inclusive,11434,4765,"Actual date filter, cell 69"
+4,Within retained centroid-selected 5-km squares,11369,65,"Inner within join, cell 70; all omissions in rejected edge squares"

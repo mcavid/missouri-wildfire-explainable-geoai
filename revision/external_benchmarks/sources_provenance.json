@@ -1,0 +1,35 @@
+{
+  "wrc.xlsx": {
+    "url": "https://wildfirerisk.org/wp-content/uploads/2026/04/wrc_download_20260415.xlsx",
+    "sha256": "437c25429eb2a1cfe755832c5a02f01f2707ffa4238712dd7ef1c4cccc76bdbd"
+  },
+  "counties.zip": {
+    "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_500k.zip",
+    "sha256": "99d6597b1fc7767deef62e01d28d8b5dcbd578e151855f7dc0d173cbf5bf0868"
+  },
+  "mtbs_2021.geojson": {
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/77/query?where=year+%3D+2021+AND+fire_type+%3D+%27Wildfire%27+AND+map_prog+%3D+%27MTBS%27&geometry=-95.8%2C35.9%2C-89%2C40.7&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&f=geojson&outSR=4326&returnGeometry=true&outFields=fire_id%2Cfire_name%2Cyear%2Cfire_type%2Cirwinid%2Cmap_id%2Cmap_prog",
+    "count": 10,
+    "sha256": "ae91b4c43b975557df8ac6b37b86a31cbf8e8aa5dcbdfae3da8f51c09849799e"
+  },
+  "mtbs_2022.geojson": {
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/79/query?where=year+%3D+2022+AND+fire_type+%3D+%27Wildfire%27+AND+map_prog+%3D+%27MTBS%27&geometry=-95.8%2C35.9%2C-89%2C40.7&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&f=geojson&outSR=4326&returnGeometry=true&outFields=fire_id%2Cfire_name%2Cyear%2Cfire_type%2Cirwinid%2Cmap_id%2Cmap_prog",
+    "count": 2,
+    "sha256": "20f2ed49179a720023c25759f7253fe319540dc4122b18b0508ae345f5719338"
+  },
+  "mtbs_2023.geojson": {
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/80/query?where=year+%3D+2023+AND+fire_type+%3D+%27Wildfire%27+AND+map_prog+%3D+%27MTBS%27&geometry=-95.8%2C35.9%2C-89%2C40.7&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&f=geojson&outSR=4326&returnGeometry=true&outFields=fire_id%2Cfire_name%2Cyear%2Cfire_type%2Cirwinid%2Cmap_id%2Cmap_prog",
+    "count": 3,
+    "sha256": "bdbd80152a8270d3fb58ca9154d30ed8d902d8d4e011dac1c895b5194fd5c294"
+  },
+  "mtbs_2024.geojson": {
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/82/query?where=year+%3D+2024+AND+fire_type+%3D+%27Wildfire%27+AND+map_prog+%3D+%27MTBS%27&geometry=-95.8%2C35.9%2C-89%2C40.7&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&f=geojson&outSR=4326&returnGeometry=true&outFields=fire_id%2Cfire_name%2Cyear%2Cfire_type%2Cirwinid%2Cmap_id%2Cmap_prog",
+    "count": 8,
+    "sha256": "d06764ef772ed94040b2da8283d92cfad3e818bba3e8d5f0a85c1bfb1f318a39"
+  },
+  "mtbs_2025.geojson": {
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/84/query?where=year+%3D+2025+AND+fire_type+%3D+%27Wildfire%27+AND+map_prog+%3D+%27MTBS%27&geometry=-95.8%2C35.9%2C-89%2C40.7&inSR=4326&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&f=geojson&outSR=4326&returnGeometry=true&outFields=fire_id%2Cfire_name%2Cyear%2Cfire_type%2Cirwinid%2Cmap_id%2Cmap_prog",
+    "count": 0,
+    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c"
+  }
+}

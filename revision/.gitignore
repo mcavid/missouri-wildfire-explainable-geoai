@@ -1,0 +1,10 @@
+# Source acquisitions and incident-level audit intermediates
+/ecoregions/sources/mo_eco_l3.*
+/external_benchmarks/sources/
+/inventory/selected_record_assignments.csv
+/inventory/unassigned_65_records.csv
+/inventory/administrative_year_utc_differences.csv
+/inventory/duplicate_candidate_records.csv
+/grid_resolution/inventory_resolution_assignments.csv
+# The small processed study raster is a release input.
+!/land_cover/Missouri_NLCD_2021_250m.tif

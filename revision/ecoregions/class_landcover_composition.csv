@@ -1,0 +1,56 @@
+susceptibility_class,category_code,category_name,cells,group_cells,percent_cells
+Very Low,11,Open water,8,1446,0.553250345781466
+Very Low,22,"Developed, low intensity",72,1446,4.9792531120332
+Very Low,23,"Developed, medium intensity",23,1446,1.59059474412171
+Very Low,24,"Developed, high intensity",4,1446,0.276625172890733
+Very Low,41,Deciduous forest,105,1446,7.26141078838174
+Very Low,42,Evergreen forest,0,1446,0
+Very Low,43,Mixed forest,0,1446,0
+Very Low,81,Pasture/hay,408,1446,28.2157676348548
+Very Low,82,Cultivated crops,805,1446,55.67081604426
+Very Low,90,Woody wetlands,16,1446,1.10650069156293
+Very Low,95,Emergent herbaceous wetlands,5,1446,0.345781466113416
+Low,11,Open water,5,1446,0.345781466113416
+Low,22,"Developed, low intensity",0,1446,0
+Low,23,"Developed, medium intensity",0,1446,0
+Low,24,"Developed, high intensity",0,1446,0
+Low,41,Deciduous forest,318,1446,21.9917012448133
+Low,42,Evergreen forest,0,1446,0
+Low,43,Mixed forest,2,1446,0.138312586445367
+Low,81,Pasture/hay,616,1446,42.6002766251729
+Low,82,Cultivated crops,502,1446,34.716459197787
+Low,90,Woody wetlands,3,1446,0.20746887966805
+Low,95,Emergent herbaceous wetlands,0,1446,0
+Moderate,11,Open water,4,1445,0.27681660899654
+Moderate,22,"Developed, low intensity",6,1445,0.41522491349481
+Moderate,23,"Developed, medium intensity",0,1445,0
+Moderate,24,"Developed, high intensity",0,1445,0
+Moderate,41,Deciduous forest,357,1445,24.7058823529412
+Moderate,42,Evergreen forest,0,1445,0
+Moderate,43,Mixed forest,0,1445,0
+Moderate,81,Pasture/hay,700,1445,48.4429065743945
+Moderate,82,Cultivated crops,375,1445,25.9515570934256
+Moderate,90,Woody wetlands,2,1445,0.13840830449827
+Moderate,95,Emergent herbaceous wetlands,1,1445,0.069204152249135
+High,11,Open water,7,1446,0.484094052558783
+High,22,"Developed, low intensity",6,1446,0.4149377593361
+High,23,"Developed, medium intensity",0,1446,0
+High,24,"Developed, high intensity",2,1446,0.138312586445367
+High,41,Deciduous forest,732,1446,50.6224066390041
+High,42,Evergreen forest,1,1446,0.0691562932226833
+High,43,Mixed forest,0,1446,0
+High,81,Pasture/hay,547,1446,37.8284923928077
+High,82,Cultivated crops,149,1446,10.3042876901798
+High,90,Woody wetlands,2,1446,0.138312586445367
+High,95,Emergent herbaceous wetlands,0,1446,0
+Very High,11,Open water,5,1446,0.345781466113416
+Very High,22,"Developed, low intensity",0,1446,0
+Very High,23,"Developed, medium intensity",0,1446,0
+Very High,24,"Developed, high intensity",0,1446,0
+Very High,41,Deciduous forest,1180,1446,81.6044260027662
+Very High,42,Evergreen forest,1,1446,0.0691562932226833
+Very High,43,Mixed forest,0,1446,0
+Very High,81,Pasture/hay,217,1446,15.0069156293223
+Very High,82,Cultivated crops,43,1446,2.97372060857538
+Very High,90,Woody wetlands,0,1446,0
+Very High,95,Emergent herbaceous wetlands,0,1446,0

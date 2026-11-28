@@ -1,0 +1,7 @@
+scenario,minimum_IncidentSize_acres,selected_records_retained,assigned_records_retained,assigned_records_excluded,positive_grid_cells,zero_grid_cells,spatial_blocks_with_positive_cells,total_spatial_blocks,missing_size_selected_excluded,zero_size_selected_excluded,models_fitted
+baseline_all_sizes,,11434,11369,0,2988,4241,89,94,0,0,0
+IncidentSize_ge_0.1_acres,0.1,9839,9790,1579,2878,4351,88,94,23,27,0
+IncidentSize_ge_1_acres,1,6084,6059,5310,2447,4782,87,94,23,27,0
+IncidentSize_ge_10_acres,10,2096,2091,9278,1259,5970,81,94,23,27,0
+IncidentSize_ge_100_acres,100,389,388,10981,285,6944,56,94,23,27,0
+IncidentSize_ge_1000_acres,1000,20,20,11349,19,7210,9,94,23,27,0
